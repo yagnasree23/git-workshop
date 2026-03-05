@@ -1,0 +1,2 @@
+Day 1: Introduction to git and git hub
+ 
